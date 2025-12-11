@@ -8,11 +8,22 @@ def beolvasas():
     sorok=b.readlines()
     print(sorok)
     print(type(sorok))
-    b.close
+    b.close()
 
     i=0
     while i<len(sorok):
-        sorok=sorok[i].strip().split(";")
-        lotto=Lotto(sorok[0],sorok[1],int(sorok[2]),sorok[3],sorok[4])
-        lotto_szamok.append()
+        sorok=sorok[i].strip().split("@")
+        hatoslotto=Lotto(sorok[0],sorok[1],sorok[2],sorok[3])
+        lotto_szamok.append(sorok)
         i+=1
+
+
+def harmadik(sorok):
+    print(f'III/A,B')
+    print(f'\t A húzások száma: {sorok}')
+    print(f'III/C')
+    print(f'\t A 43. héten húzott számok átlaga: ')
+    
+    print(f'III/D')
+    print(f'\t Az első legnagyobb kihúzott szám értéke: ')
+

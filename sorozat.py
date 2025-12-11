@@ -11,5 +11,5 @@ def masodik():
 
     return sorozat
 
-masodik()
+
 
